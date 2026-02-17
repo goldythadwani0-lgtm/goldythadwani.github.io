@@ -1,0 +1,13 @@
+<h1>Contact Messages</h1>
+<div id="data"></div>
+
+<script>
+fetch("/messages")
+.then(res=>res.json())
+.then(data=>{
+ data.forEach(m=>{
+  document.getElementById("data").innerHTML+=
+   `<p>${m.name} | ${m.email}<br>${m.message}</p><hr>`;
+ });
+});
+</script>

@@ -1,0 +1,113 @@
+body{
+ font-family:Arial;
+ text-align:center;
+ background:#eef3ff;
+}
+
+header{
+ background:#003366;
+ color:white;
+ padding:40px;
+}
+
+section{
+ padding:30px;
+}
+
+
+
+button{
+ padding:10px 20px;
+ background:#003366;
+ color:white;
+ border:none;
+}
+.skills {
+  background: #f4f8ff;
+  padding: 40px;
+  text-align: center;
+}
+
+.skills h2 {
+  color: #003366;
+  margin-bottom: 20px;
+}
+
+.skills p {
+  max-width: 900px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+.skills ul {
+  text-align: left;
+  max-width: 800px;
+  margin: auto;
+  margin-top: 20px;
+}
+
+.skills li {
+  margin: 12px 0;
+}
+.projects {
+  padding: 40px;
+  background: #ffffff;
+  text-align: center;
+}
+
+.projects h2 {
+  color: #003366;
+  margin-bottom: 20px;
+}
+
+.projects p {
+  max-width: 900px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+.project-box {
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 800px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.project-box:hover {
+  transform: scale(1.02);
+  box-shadow: 0px 0px 10px #ccc;
+}
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 30px;
+}
+
+.profile-pic {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #003366;
+}
+.profile-text {
+  text-align: left;
+}
+
+.resume-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 18px;
+  background: white;
+  color: #003366;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.resume-btn:hover {
+  background: #ddd;
+}
